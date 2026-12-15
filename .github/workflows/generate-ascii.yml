@@ -5,23 +5,23 @@ on:
 
 jobs:
     ascii-job:
-    runs-on: ubuntu-latest
+        runs-on: ubuntu-latest
 
-    steps:
-    - name: checkout repo
-      uses: actions/checkout@v7
+        steps:
+        - name: checkout repo
+          uses: actions/checkout@v7
 
-    - name: Install cowsay program
-      run: sudo apt-get install cowsay -y
+        - name: Install cowsay program
+          run: sudo apt-get install cowsay -y
 
-    - name: Execute Cowsay CMD
-      run: cowsay -f dragon "Run for cover, I am a DRAGON...RAWR" >> dragon.txt
+        - name: Execute Cowsay CMD
+          run: cowsay -f dragon "Run for cover, I am a DRAGON...RAWR" >> dragon.txt
 
-    - name: Test File Exists
-      run: grep -i "dragon" dragon.txt
+        - name: Test File Exists
+          run: grep -i "dragon" dragon.txt
 
-    - name: Read File
-      run: cat dragon.txt
+        - name: Read File
+          run: cat dragon.txt
 
-    - nmae: List Repo Files
-      run: ls -ltra
+        - nmae: List Repo Files
+          run: ls -ltra
