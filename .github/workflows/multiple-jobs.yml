@@ -28,7 +28,7 @@ jobs:
           run: grep -i "dragon" dragon.txt
 
     deploy_job_3:
-        runs_on: ubuntu-latest
+        runs-on: ubuntu-latest
 
         steps:
         - name: Read File
