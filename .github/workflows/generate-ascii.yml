@@ -23,5 +23,5 @@ jobs:
         - name: Read File
           run: cat dragon.txt
 
-        - nmae: List Repo Files
+        - name: List Repo Files
           run: ls -ltra
